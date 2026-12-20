@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>City Hospital - Management System</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <header>
+        <h1>City Hospital Management System</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="doctors.html">Doctors</a>
+            <a href="appointment.html">Appointment</a>
+            <a href="login.html">Login</a>
+            
+        </nav>
+    </header>
+
+    <section>
+        <h2>Welcome to City Hospital</h2>
+        <p>Book your appointment online.</p>
+        <form action="/book" method="POST">
+            <input type="text" name="name" placeholder="Enter Your Name" required>
+            <br><br>
+            <select name="doctor" required>
+                <option value="">-- Select Doctor --</option>
+                <option value="Dr. Aslam - Heart">Dr. Aslam - Heart</option>
+                <option value="Dr. Atif - Child">Dr. Atif - Child</option>
+                <option value="Dr. Fawad - General">Dr. Fawad - General</option>
+            </select>
+            <br><br>
+            <input type="date" name="date" required>
+            <br><br>
+            <button type="submit">Book Appointment</button>
+        </form>
+    </section>
+    <script src="/static/script.js"></script>
+<br><br>
+
+<div style="display: flex; justify-content: center; gap: 20px; text-align: center;">
+    <div style="background: white; padding: 20px; border-radius: 10px; box-shadow: 0 0 10px #ccc; width: 200px;">
+        <h3>Expert Doctors</h3>
+        <p>Best doctors for Heart, Children & General diseases.</p>
+    </div>
+    <div style="background-color: aliceblue; padding: 20px; border-radius: 10px; box-shadow: 0 0 10px #ccc; width: 200px;">
+        <h3>24/7 Support</h3>
+        <p>Round-the-clock support for everyone.</p>
+    </div>    
+
+    <br>
+    <footer style="text-align: center;">
+        <p>&copy City Hospital. All rights reserved.</p>
+    </footer>
+</body>
+</html>

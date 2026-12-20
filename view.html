@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>All Appointments</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <header><h1>Booked Appointments</h1></header>
+    <section>
+    {% if appointments %}
+        {% for a in appointments %}
+        <p><b>{{ a['name'] }}</b> - {{ a['doctor'] }} - {{ a['date'] }}</p>
+        {% endfor %}
+    {% else %}
+        <p>No appointments found.</p>
+        {% endif %}
+
+        <br>
+        <a href="/index.html">Back to Home</a>
+    
+    </section>
+</body> 
+</html>

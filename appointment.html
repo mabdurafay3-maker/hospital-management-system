@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Appointment</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <header>
+        <h1>Book Appointment</h1>
+        <a href="index.html">Home</a>
+    </header>
+    <section>
+        <form method="POST" action="/book">
+        <h2>Enter your details</h2>
+        <p>Your Name:</p>
+        <input type="text" name="name" placeholder="Enter Name">
+        <p>Doctor Name:</p>
+        <select name="doctor" required>
+            <option value="">-- Select Doctor --</option>
+            <option value="Dr. Aslam - Heart">Dr. Aslam - Heart</option>
+            <option value="Dr. Atif - Child">Dr. Atif - Child</option>
+            <option value="Dr. Fawad - General">Dr. Fawad - General</option>
+        </select>
+        <p>Date:</p>
+        <input type="date" name="date">
+        <button type="submit" onclick="alert('Appointment Booked!')">Submit</button>
+        </form>
+    </section>
+</body>
+</html>

@@ -1,0 +1,6 @@
+body { font-family: Arial; margin: 0; }
+header { background: #da1e1e; color:rgb(237, 234, 234); padding: 20px; text-align: center; }
+section { text-align: center; padding: 50px; }
+button { background: #2016a8; color: white; padding: 12px 20px; border: none; font-size: 16px; cursor: pointer; }
+
+nav a { color: rgb(21, 1, 1); text-decoration: none; font-weight: bold; margin: 0 10px; }
